@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout Note - Bella Olonje</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="screen">
+      <header class="topbar">
+        <a class="topbar__back" href="checkout-payment.html">
+          <img class="topbar__icon" src="../assets/icons/icon-back.svg" alt="Back">
+        </a>
+        <h1 class="topbar__title">Checkout</h1>
+      </header>
+      <div class="checkout">
+        <h2 class="checkout__heading">Payment</h2>
+        <section>
+          <h3 class="checkout__section-title">Payment method</h3>
+          <div class="info-card option-card option-card--payment">
+            <div class="option-card__row">
+              <span class="radio radio--active"></span>
+              <span class="option-card__icon-box">
+                <img class="option-card__icon" src="../assets/icons/icon-card.svg" alt="">
+              </span>
+              <span class="option-card__text">Card</span>
+            </div>
+            <div class="option-card__row">
+              <span class="radio"></span>
+              <span class="option-card__icon-box option-card__icon-box--pink">
+                <img class="option-card__icon" src="../assets/icons/icon-bank.svg" alt="">
+              </span>
+              <span class="option-card__text">Bank account</span>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="checkout__total">
+        <span>Total</span>
+        <strong class="checkout__sum">23,000</strong>
+      </div>
+      <a class="button" href="home.html">Proceed to payment</a>
+      <div class="note-cover"></div>
+      <div class="note-modal">
+        <h2 class="note-modal__title">Please note</h2>
+        <div class="note-modal__body">
+          <p class="note-modal__label">Delivery to Mainland</p>
+          <p class="note-modal__price">N1,000 - N2,000</p>
+          <div class="note-modal__rule"></div>
+          <p class="note-modal__label">Delivery to Island</p>
+          <p class="note-modal__price">N2,000 - N3,000</p>
+        </div>
+        <a class="note-modal__cancel" href="checkout-payment.html">Cancel</a>
+        <a class="note-modal__proceed" href="home.html">Proceed</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
